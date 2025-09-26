@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Portfolio website of Uday Ram. A summary of professional experience, skills, and contact information."
+    />
+    <title>Uday Ram - Portfolio</title>
+
+    <!--==================== META TAGS =====================-->
+    <meta property="og:title" content="Uday Ram - Software Engineer" />
+    <meta property="og:image" content="assets/img/Uday.png" />
+    <meta
+      property="og:description"
+      content="Portfolio website of Uday Ram. A summary of professional experience, skills, and contact information."
+    />
+    <meta name="twitter:title" content="Uday Ram - Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Portfolio website of Uday Ram. A summary of professional experience, skills, and contact information."
+    />
+    <meta name="twitter:image" content="assets/img/Uday.png" />
+
+    <!--==================== UNICONS ====================-->
+    <link
+      rel="stylesheet"
+      href="https://unicons.iconscout.com/release/v4.0.0/css/line.css"
+    />
+
+    <!-- ==================== PWA =================== -->
+    <link rel="manifest" href="manifest.json" />
+    <link rel="apple-touch-icon" href="assets/img/Uday.png" />
+    <meta name="apple-mobile-web-app-status-bar" content="#6E57E0" />
+    <meta name="theme-color" content="#6E57E0" />
+
+    <!-- ============ FAVICONS ============== -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/img/favicons/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="assets/img/favicons/favicon-16x16.png"
+    />
+    <link rel="icon" type="image/x-icon" href="assets/img/favicons/favicon.ico" />
+
+    <!--==================== CSS ====================-->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <!-- Circle avatar style (move to assets/css/styles.css if you prefer) -->
+    <style>
+      .home__circle-img{
+        width:220px;height:220px;border-radius:50%;
+        object-fit:cover;border:4px solid var(--first-color);
+        box-shadow:0 4px 15px rgba(0,0,0,.2);
+      }
+    </style>
+  </head>
+
+  <body>
+    <!--==================== LOADER ====================-->
+    <div id="loading">
+      <div class="loader"><span><</span><span>/></span></div>
+    </div>
+
+    <!--==================== HEADER ====================-->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="#" class="nav__logo noSelect">Uday Ram</a>
+
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list grid">
+            <li class="nav__item">
+              <a href="#home" class="nav__link noSelect active-link">
+                <i class="uil uil-estate nav__icon"></i> Home
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#qualification" class="nav__link noSelect">
+                <i class="uil uil-user nav__icon"></i> Education
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#services" class="nav__link noSelect">
+                <i class="uil uil-briefcase-alt nav__icon"></i> Work Experience
+              </a>
+            </li>
+            <li class="nav__item">
+              <a href="#contact" class="nav__link noSelect">
+                <i class="uil uil-message nav__icon"></i> Contact Me
+              </a>
+            </li>
+          </ul>
+          <i class="uil uil-times nav__close noSelect" id="nav-close"></i>
+        </div>
+
+        <div class="nav__btns">
+          <i class="uil uil-moon change-theme" id="theme-button"></i>
+          <div class="nav__toggle noSelect" id="nav-toggle">
+            <i class="uil uil-apps"></i>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+      <!--==================== HOME ====================-->
+      <section class="home section" id="home">
+        <div class="home__container container grid">
+          <div class="home__content grid">
+            <div class="home__social">
+              <a
+                href="https://www.linkedin.com/in/uday-ram-022427192/"
+                target="_blank"
+                rel="noopener"
+                class="home__social-icon"
+              >
+                <i class="uil uil-linkedin-alt"></i>
+              </a>
+              <a
+                href="https://github.com/UdayPatapanchala"
+                target="_blank"
+                rel="noopener"
+                class="home__social-icon"
+              >
+                <i class="uil uil-github-alt"></i>
+              </a>
+            </div>
+
+            <div class="home__img">
+              <!-- Replaced blob SVG with a circular image -->
+              <img src="assets/img/Uday.png" alt="Uday Ram" class="home__circle-img" />
+            </div>
+
+            <div class="home__data">
+              <h1 class="home__title">Hi, I am Uday Ram</h1>
+              <h3 class="home__subtitle">
+                Senior Software Engineer
+              </h3>
+              <a href="#contact" class="button button--flex">
+                Contact Me<i class="uil uil-message button__icon"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== EDUCATION ====================-->
+      <section class="qualification section" id="qualification">
+        <h2 class="section__title">Education</h2>
+        <span class="section__subtitle">My academic journey</span>
+
+        <div class="qualification__container container">
+          <div class="qualification__content" data-content id="education">
+            <div class="qualification__data">
+              <div></div>
+              <div>
+                <span class="qualification__rounder"></span>
+                <span class="qualification__line"></span>
+              </div>
+              <div>
+                <h3 class="qualification__title">
+                  Bachelor of Technology, Computer Science
+                </h3>
+                <span class="qualification__subtitle">India</span>
+              </div>
+            </div>
+
+            <div class="qualification__data">
+              <div>
+                <h3 class="qualification__title">
+                  Master in Computer Science
+                </h3>
+                <span class="qualification__subtitle">USA</span>
+              </div>
+              <div>
+                <span class="qualification__rounder"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== WORK HISTORY ====================-->
+      <section class="services section" id="services">
+        <h2 class="section__title">Work History</h2>
+        <span class="section__subtitle">My professional experience</span>
+
+        <div class="services__container container grid">
+          <!-- Claritev -->
+          <div class="services__content">
+            <h3 class="services__title">
+              Senior Software Engineer<br />Claritev, Naperville, IL
+            </h3>
+            <span class="button button--flex button--small button--link services__button">
+              <i class="uil uil-arrow-right button__icon"></i>
+            </span>
+            <div class="services__modal">
+              <div class="services__modal-content">
+                <h4 class="services__modal-title">
+                  Claritev | Healthcare Technology Engineering
+                </h4>
+                <h6>Jan 2025 – Present</h6>
+                <i class="uil uil-times services__modal-close"></i>
+                <ul class="services__modal-services grid">
+                  <li><i class="uil uil-check-circle services__modal-icon"></i>Built CI/CD pipelines with Azure DevOps & Jenkins.</li>
+                  <li><i class="uil uil-check-circle services__modal-icon"></i>Automated deployments across Kubernetes (AKS/EKS/GKE).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- State of Wisconsin -->
+          <div class="services__content">
+            <h3 class="services__title">
+              Senior Software Engineer<br />State of Wisconsin
+            </h3>
+            <span class="button button--flex button--small button--link services__button">
+              <i class="uil uil-arrow-right button__icon"></i>
+            </span>
+            <div class="services__modal">
+              <div class="services__modal-content">
+                <h4 class="services__modal-title">Finance Platform Solutions</h4>
+                <h6>Jun 2024 – Dec 2024</h6>
+                <i class="uil uil-times services__modal-close"></i>
+                <ul class="services__modal-services grid">
+                  <li><i class="uil uil-check-circle services__modal-icon"></i>Managed AWS infra (EC2, S3, IAM, CloudFormation).</li>
+                  <li><i class="uil uil-check-circle services__modal-icon"></i>Developed monitoring dashboards with Splunk & Datadog.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Santander -->
+          <div class="services__content">
+            <h3 class="services__title">
+              Software Engineer<br />Santander Group, India
+            </h3>
+            <span class="button button--flex button--small button--link services__button">
+              <i class="uil uil-arrow-right button__icon"></i>
+            </span>
+            <div class="services__modal">
+              <div class="services__modal-content">
+                <h4 class="services__modal-title">Digital Banking Engineering</h4>
+                <h6>Oct 2021 – Dec 2023</h6>
+                <i class="uil uil-times services__modal-close"></i>
+                <ul class="services__modal-services grid">
+                  <li><i class="uil uil-check-circle servic
